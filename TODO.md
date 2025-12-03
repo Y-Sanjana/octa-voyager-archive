@@ -1,0 +1,6 @@
+- [x] Add Google Fonts link for Orbitron in index.html
+- [x] Update CSS variables for refined colors
+- [x] Change font families in CSS to use Orbitron for headings
+- [x] Enhance background with additional star effects and nebula overlay
+- [x] Add subtle animations (e.g., floating stars)
+- [x] Add a small visual element (stylized spaceship silhouette) in the header

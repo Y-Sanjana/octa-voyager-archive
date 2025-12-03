@@ -1,0 +1,104 @@
+:root {
+    --primary-accent: #aaff66; 
+    --terminal-bg: rgba(4, 12, 24, 0.95); /* Slightly darker for better contrast */
+    --text-color: #e0e6ed;
+    --font-heading: 'Orbitron', sans-serif;
+    --font-body: 'Montserrat', sans-serif;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body, html {
+    min-height: 100%;
+    font-family: var(--font-body);
+    color: var(--text-color);
+    line-height: 1.8;
+    font-weight: 300;
+}
+
+/* --- BACKGROUND FIX --- */
+body {
+    /* This ensures the BG covers the whole screen and doesn't scroll away */
+    background: url('assets/background.png') no-repeat center center fixed;
+    background-size: cover;
+    background-color: #020408; /* Fallback color */
+}
+
+.terminal-interface {
+    max-width: 800px;
+    margin: 60px auto; 
+    padding: 50px;
+    background-color: var(--terminal-bg);
+    border: 1px solid rgba(170, 255, 102, 0.2); 
+    box-shadow: 0 0 50px rgba(0,0,0,0.8);
+    border-radius: 4px;
+    backdrop-filter: blur(2px); /* Makes text sharper against stars */
+}
+
+/* --- HEADING FIX --- */
+h1.archive-title {
+    text-align: center;
+    font-family: var(--font-heading);
+    color: var(--primary-accent);
+    text-transform: uppercase;
+    
+    /* Force single line & adjust size */
+    white-space: nowrap; 
+    font-size: 1.6rem; /* Reduced to fit on one line */
+    letter-spacing: 1px;
+    
+    margin-bottom: 1rem;
+    text-shadow: 0 0 10px rgba(170, 255, 102, 0.4);
+}
+
+.divider {
+    height: 1px;
+    background: linear-gradient(90deg, transparent, var(--primary-accent), transparent);
+    margin-bottom: 3rem;
+    opacity: 0.5;
+}
+
+h2 {
+    font-family: var(--font-heading);
+    color: var(--primary-accent);
+    font-size: 1.3rem;
+    margin-top: 2.5rem;
+    margin-bottom: 1rem;
+    border-bottom: 1px solid rgba(170, 255, 102, 0.2);
+    display: inline-block;
+    letter-spacing: 1px;
+}
+
+p { margin-bottom: 1.5rem; }
+
+/* BOLD TEXT STYLING */
+strong {
+    font-weight: 700;
+    color: var(--primary-accent);
+    text-shadow: 0 0 8px rgba(170, 255, 102, 0.2);
+}
+
+.closing-statement {
+    text-align: center;
+    margin-top: 4rem;
+    font-family: var(--font-heading);
+    color: var(--primary-accent);
+    letter-spacing: 1px;
+    font-size: 0.9rem;
+}
+
+/* Mobile Adjustments */
+@media (max-width: 768px) {
+    .terminal-interface { 
+        margin: 0; 
+        padding: 40px 20px; 
+        min-height: 100vh;
+        border: none;
+        border-radius: 0;
+    }
+
+    h1.archive-title {
+        font-size: 1.1rem; /* Smaller on phone to stay single line */
+        letter-spacing: 0.5px;
+    }
+}
